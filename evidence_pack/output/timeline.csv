@@ -1,0 +1,35 @@
+utc,event,source
+2026-11-17 08:31:02,login[611]: session opened for user rmehta,auth.log
+2026-11-17 18:42:03,"USB SanDisk Ultra (S/N 4C5300091022115577) connected, mounted /media/rmehta/USB1",kern.log/syslog
+2026-11-17 18:43:10,Shell: cd ~/Documents/Project_Falcon && ls -la,.bash_history
+2026-11-17 18:43:40,File opened in editor: Falcon_Roadmap.txt,recently-used.xbel
+2026-11-17 18:44:05,Shell: cp -r ~/Documents/Project_Falcon /media/rmehta/USB1/,.bash_history
+2026-11-17 18:44:06,File last accessed: Falcon_Roadmap.txt,inode atime
+2026-11-17 18:50:40,Shell: sync && umount /media/rmehta/USB1,.bash_history
+2026-11-17 18:51:30,USB 4C5300091022115577 disconnected,kern.log
+2026-11-18 08:40:15,login[611]: session opened for user rmehta,auth.log
+2026-11-18 12:07:30,File opened in editor: Client_List.csv,recently-used.xbel
+2026-11-18 12:08:20,File last accessed: Client_List.csv,inode atime
+2026-11-18 12:08:21,Shell: zip /tmp/holiday.zip ~/Documents/Project_Falcon/Client_List.csv ~/Documents/Project_Falc,.bash_history
+2026-11-18 12:09:02,Shell: mv /tmp/holiday.zip ~/Pictures/holiday_photo.jpg,.bash_history
+2026-11-18 12:14:48,Shell: mutt -s 'Holiday pics' -a ~/Pictures/holiday_photo.jpg -- r.mehta.personal@example.org <,.bash_history
+2026-11-18 12:14:49,File last accessed: holiday_photo.jpg,inode atime
+2026-11-18 12:14:51,E-mail to r.mehta.personal@example.org with attachment holiday_photo.jpg (a ZIP of Client_List.csv + Falcon_Roadmap.txt),sent mbox
+2026-11-18 19:03:12,"USB Kingston DataTraveler 3.0 (S/N 0014780D12345678) connected, mounted /media/rmehta/KINGSTON",kern.log/syslog
+2026-11-18 19:03:55,File opened in editor: salary_review.txt,recently-used.xbel
+2026-11-18 19:04:30,Shell: cp ~/Documents/Project_Falcon/salary_review.txt /media/rmehta/KINGSTON/,.bash_history
+2026-11-18 19:04:31,File last accessed: salary_review.txt,inode atime
+2026-11-18 19:11:40,Shell: umount /media/rmehta/KINGSTON,.bash_history
+2026-11-18 19:12:44,USB 0014780D12345678 disconnected,kern.log
+2026-11-19 08:44:09,login[611]: session opened for user rmehta,auth.log
+2026-11-19 08:57:00,Shell: sudo apt install bleachbit -y,.bash_history
+2026-11-19 08:57:02,sudo: rmehta : TTY=pts/0 ; PWD=/home/rmehta ; USER=root ; COMMAND=/usr/bin/apt install ble,auth.log
+2026-11-19 09:00:21,Shell: mv ~/Documents/Project_Falcon/Client_List.csv ~/.local/share/Trash/files/,.bash_history
+2026-11-19 09:01:10,Deleted: Falcon_Budget.pdf (recoverable),inode dtime
+2026-11-19 09:01:10,Deleted: Falcon_Roadmap_old.zip (recoverable),inode dtime
+2026-11-19 09:01:10,Deleted: board_preview.png (recoverable),inode dtime
+2026-11-19 09:01:10,Shell: rm ~/Documents/Project_Falcon/Falcon_Budget.pdf ~/Pictures/board_preview.png ~/Documents,.bash_history
+2026-11-19 09:03:44,Deleted: pricing_sheet.csv (wiped by shred),inode dtime
+2026-11-19 09:03:44,Shell: shred -u -n 3 ~/Documents/Project_Falcon/pricing_sheet.csv,.bash_history
+2026-11-19 09:06:15,Shell: bleachbit --clean system.tmp bash.history,.bash_history
+2026-11-19 09:07:30,login[611]: session closed for user rmehta,auth.log

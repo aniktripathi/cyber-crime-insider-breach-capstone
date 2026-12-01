@@ -1,0 +1,13 @@
+=== CASE ECLIPSE : ACQUISITION LOG ===
+[2026-12-01T09:26:15Z] Examiner : Anik Tripathi
+[2026-12-01T09:26:15Z] Host     : Linux 6.18.44-fc-v1045 x86_64
+[2026-12-01T09:26:15Z] Source   : work/laptop_src.dd  (25165824 bytes)
+[2026-12-01T09:26:15Z] Source set read-only (software write-block simulation)
+[2026-12-01T09:26:15Z] SHA-256 (source, BEFORE imaging): 728ac778eef2f144ef58015372694cbdbb17ad3323077e87f97f5c0700b32fd4
+[2026-12-01T09:26:15Z] MD5     (source, BEFORE imaging): e76fb63ac849050a4a8f1b15386506f7
+[2026-12-01T09:26:15Z] Command  : dd if=work/laptop_src.dd of=work/disk/evidence_image.dd bs=4096 conv=noerror,sync status=none
+[2026-12-01T09:26:15Z] dd exit code: 0
+[2026-12-01T09:26:15Z] SHA-256 (image)                 : 728ac778eef2f144ef58015372694cbdbb17ad3323077e87f97f5c0700b32fd4
+[2026-12-01T09:26:15Z] MD5     (image)                 : e76fb63ac849050a4a8f1b15386506f7
+[2026-12-01T09:26:15Z] SHA-256 (source, AFTER imaging) : 728ac778eef2f144ef58015372694cbdbb17ad3323077e87f97f5c0700b32fd4
+[2026-12-01T09:26:15Z] RESULT: VERIFIED - source(before) == image == source(after)

@@ -1,0 +1,58 @@
+
+=== 1. File inventory (allocated) ===
+  /.local/share/Trash/files/Client_List.csv        530 B ASCII text 
+  /Documents/Project_Falcon/Falcon_Roadmap.txt     496 B ASCII text 
+  /Documents/Project_Falcon/salary_review.txt      101 B ASCII text 
+  /Pictures/holiday_photo.jpg                      476 B ZIP archive  <-- EXTENSION MISMATCH
+
+=== 2. External device activity (kern.log + syslog) ===
+  SanDisk Ultra  serial 4C5300091022115577
+    connected Nov 17 18:42:03 -> removed Nov 17 18:51:30  mounted at /media/rmehta/USB1
+  Kingston DataTraveler 3.0  serial 0014780D12345678
+    connected Nov 18 19:03:12 -> removed Nov 18 19:12:44  mounted at /media/rmehta/KINGSTON
+
+=== 3. User activity and file-access logs ===
+  auth.log: Nov 17 08:31:02 CORP-LT-0412 login[611]: pam_unix(login:session): session opened for user rmehta
+  auth.log: Nov 18 08:40:15 CORP-LT-0412 login[611]: pam_unix(login:session): session opened for user rmehta
+  auth.log: Nov 19 08:44:09 CORP-LT-0412 login[611]: pam_unix(login:session): session opened for user rmehta
+  auth.log: Nov 19 08:57:02 CORP-LT-0412 sudo: rmehta : TTY=pts/0 ; PWD=/home/rmehta ; USER=root ; COMMAND=/usr/
+  auth.log: Nov 19 09:07:30 CORP-LT-0412 login[611]: pam_unix(login:session): session closed for user rmehta
+  recently-used.xbel: opened ~/Documents/Project_Falcon/Falcon_Roadmap.txt at 2026-11-17T18:43:40Z
+  recently-used.xbel: opened ~/Documents/Project_Falcon/salary_review.txt at 2026-11-18T19:03:55Z
+  recently-used.xbel: opened ~/Documents/Project_Falcon/Client_List.csv at 2026-11-18T12:07:30Z
+  .bash_history: 13 timestamped commands (last at 2026-11-19 09:06:15)
+    2026-11-17 18:44:05  cp -r ~/Documents/Project_Falcon /media/rmehta/USB1/
+    2026-11-18 12:08:21  zip /tmp/holiday.zip ~/Documents/Project_Falcon/Client_List.csv ~/Documents/Proj
+    2026-11-18 12:09:02  mv /tmp/holiday.zip ~/Pictures/holiday_photo.jpg
+    2026-11-18 12:14:48  mutt -s 'Holiday pics' -a ~/Pictures/holiday_photo.jpg -- r.mehta.personal@examp
+    2026-11-18 19:04:30  cp ~/Documents/Project_Falcon/salary_review.txt /media/rmehta/KINGSTON/
+    2026-11-19 08:57:00  sudo apt install bleachbit -y
+    2026-11-19 09:00:21  mv ~/Documents/Project_Falcon/Client_List.csv ~/.local/share/Trash/files/
+    2026-11-19 09:01:10  rm ~/Documents/Project_Falcon/Falcon_Budget.pdf ~/Pictures/board_preview.png ~/D
+    2026-11-19 09:03:44  shred -u -n 3 ~/Documents/Project_Falcon/pricing_sheet.csv
+    2026-11-19 09:06:15  bleachbit --clean system.tmp bash.history
+
+=== 4. E-mail exfiltration check ===
+  Sent Wed, 18 Nov 2026 12:14:51 +0000 to r.mehta.personal@example.org  subject 'Holiday pics'
+  attachment holiday_photo.jpg sha256 6423c81366035e32606417ce...
+  disk file holiday_photo.jpg sha256 6423c81366035e32606417ce...  -> IDENTICAL
+  attachment is really: ZIP archive; members: Client_List.csv, Falcon_Roadmap.txt
+
+=== 5. Trash and deleted-file recovery ===
+  Trash: ~/Documents/Project_Falcon/Client_List.csv trashed 2026-11-19T09:00:21
+  inode 26 /Documents/Project_Falcon/Falcon_Budget.pdf    628 B deleted 2026-11-19 09:01:10
+           RECOVERED intact; format=PDF document; entropy=4.82 bits/byte
+  inode 27 /Documents/Project_Falcon/Falcon_Roadmap_old.zip   183 B deleted 2026-11-19 09:01:10
+           RECOVERED intact; format=ZIP archive; entropy=4.92 bits/byte
+  inode 30 /Pictures/board_preview.png                    583 B deleted 2026-11-19 09:01:10
+           RECOVERED intact; format=PNG image; entropy=4.33 bits/byte
+  inode 28 /Documents/Project_Falcon/pricing_sheet.csv   3180 B deleted 2026-11-19 09:03:44
+           OVERWRITTEN (not recoverable); format=unknown binary; entropy=7.94 bits/byte
+
+=== 6. Anti-forensics ===
+  shred -u -n 3 on pricing_sheet.csv: inode freed, block holds random data (entropy ~8) instead of CSV text (~4)
+  bleachbit installed 08:57 (auth.log sudo) and run 09:06 with 'bash.history' cleaner; history ends 09:06:15
+  Intent evidence survives: shell history, sudo log, kern.log USB serials, mailbox copy of the attachment
+  signature carve found 4 PDF/PNG/ZIP objects; no CSV signature exists, so shredded CSV cannot be carved
+
+timeline rows 34; ledger rows 8

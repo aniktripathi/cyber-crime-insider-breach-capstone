@@ -1,0 +1,26 @@
+{
+  "deleted": {
+    "/home/rmehta/Documents/Project_Falcon/Falcon_Budget.pdf": {
+      "inode": 26,
+      "size": 628,
+      "sha256": "4759f42e48d0a5885c3f8a337c02bd97d77b152d38dce408c3a2b8efd5e51cb1"
+    },
+    "/home/rmehta/Pictures/board_preview.png": {
+      "inode": 30,
+      "size": 583,
+      "sha256": "ad1c514720ba8f5eab2bb0d975802b1492d42cf1b0f7e4f1fb92c04233a4a07c"
+    },
+    "/home/rmehta/Documents/Project_Falcon/Falcon_Roadmap_old.zip": {
+      "inode": 27,
+      "size": 183,
+      "sha256": "0cad1bdd7d1ff4f897d9c6fc5fee385516d4b0c54c3382680ef85858a696855f"
+    }
+  },
+  "shredded": {
+    "/home/rmehta/Documents/Project_Falcon/pricing_sheet.csv": {
+      "inode": 28,
+      "size": 3180,
+      "sha256": "a2b7b7d5b60088d4f646b1f8269870035038fd80390aece216ed3ee917f95c0f"
+    }
+  }
+}

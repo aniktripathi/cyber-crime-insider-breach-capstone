@@ -1,0 +1,9 @@
+path,status,size,format,sha256,time_a,time_b,time_c
+/home/rmehta/.local/share/Trash/files/Client_List.csv,ACTIVE,530,ASCII text,e94fc35ef2f343d8e7a426434b9871107e51da71edb587726f33719d9e21e218,2026-10-01 10:00:00,2026-10-30 12:00:00,2026-11-18 12:08:20
+/home/rmehta/Documents/Project_Falcon/Falcon_Roadmap.txt,ACTIVE,496,ASCII text,62f5dc4ee22d553e2dcac10da3ca92638b18cca9b66a25ec54d31d9ecd804973,2026-10-05 10:00:00,2026-11-10 15:20:11,2026-11-17 18:44:06
+/home/rmehta/Documents/Project_Falcon/salary_review.txt,ACTIVE,101,ASCII text,3e3634bbea20ddb91b9b7fb7c7abda5b4aefe37ae51c30ce1b7e64104d28e6fd,2026-10-20 09:10:00,2026-10-20 09:10:00,2026-11-18 19:04:31
+/home/rmehta/Pictures/holiday_photo.jpg,ACTIVE - EXTENSION MISMATCH,476,ZIP archive,6423c81366035e32606417ce04e9621b745fc366f1ee55f3ff7e8865adcc36f4,2026-11-18 12:09:02,2026-11-18 12:08:21,2026-11-18 12:14:49
+/home/rmehta/Documents/Project_Falcon/Falcon_Budget.pdf,DELETED - RECOVERED intact,628,PDF document,4759f42e48d0a5885c3f8a337c02bd97d77b152d38dce408c3a2b8efd5e51cb1,2026-10-12 11:00:00,2026-10-12 11:00:00,2026-11-19 09:01:10
+/home/rmehta/Documents/Project_Falcon/Falcon_Roadmap_old.zip,DELETED - RECOVERED intact,183,ZIP archive,0cad1bdd7d1ff4f897d9c6fc5fee385516d4b0c54c3382680ef85858a696855f,2026-09-01 10:00:00,2026-09-01 10:00:00,2026-11-19 09:01:10
+/home/rmehta/Pictures/board_preview.png,DELETED - RECOVERED intact,583,PNG image,ad1c514720ba8f5eab2bb0d975802b1492d42cf1b0f7e4f1fb92c04233a4a07c,2026-10-12 11:05:00,2026-10-12 11:05:00,2026-11-19 09:01:10
+/home/rmehta/Documents/Project_Falcon/pricing_sheet.csv,DELETED - OVERWRITTEN (not recoverable),3180,unknown binary,5b2c329d0747c3d9a9bd1c000ca87ffd73b23f40209274ee9483d973d823d79b,2026-10-14 16:00:00,2026-11-12 10:30:00,2026-11-19 09:03:44
